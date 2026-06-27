@@ -1,0 +1,35 @@
+{
+  "name": "circ-import",
+  "version": "1.0.0",
+  "description": "Find circular imports in JavaScript and TypeScript projects. Zero dependencies.",
+  "main": "index.js",
+  "bin": {
+    "circ-import": "index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "circular",
+    "imports",
+    "dependencies",
+    "cycle",
+    "detection",
+    "typescript",
+    "javascript",
+    "lint",
+    "static-analysis"
+  ],
+  "author": "buzzmon",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fan-tech-org/circ-import.git"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
